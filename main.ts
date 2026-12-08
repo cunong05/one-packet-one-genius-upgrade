@@ -6,7 +6,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const LINE =
-  "Crack an egg into the simmering broth, swirl in a knob of butter and a spoon of chili crisp — the yolk turns the packet soup silky, rich, and restaurant-worthy.";
+  "Bloom the oil sachet with smashed garlic and a pinch of sugar until it crackles, then toss the noodles through it — the bowl turns glossy, garlicky, and hawker-stall rich.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 fs.mkdirSync(outDir, { recursive: true });
